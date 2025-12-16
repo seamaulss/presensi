@@ -1,0 +1,7 @@
+NIP : 0001
+email : admin@contoh.com
+password : password
+
+NIP : 0002
+email : karyawan@example.com
+password : password
